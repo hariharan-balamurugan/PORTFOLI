@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hari Haran B | Full Stack Developer & AI Enthusiast</title>
+  <meta name="description" content="Portfolio of Hari Haran B — Enthusiastic Full Stack Developer skilled in React.js, Node.js, Java, MongoDB, and AI/ML. Seeking opportunities as a Software Developer." />
+  <meta name="keywords" content="Hari Haran, Full Stack Developer, React.js, Node.js, Java, MongoDB, AI Data Science, portfolio" />
+  <meta property="og:title" content="Hari Haran B | Full Stack Developer" />
+  <meta property="og:description" content="Building responsive, real-time web applications with React.js, Node.js, Java, and AI/ML." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ===== CURSOR ===== -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follower" id="cursor-follower"></div>
+
+<!-- ===== LOADER ===== -->
+<div class="loader" id="loader">
+  <div class="loader-inner">
+    <div class="loader-logo">&lt;HH/&gt;</div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+  </div>
+</div>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-logo">
+    <span class="logo-bracket">&lt;</span>HH<span class="logo-bracket">/&gt;</span>
+  </div>
+  <ul class="nav-links" id="nav-links" role="list">
+    <li><a href="#home"          class="nav-link">Home</a></li>
+    <li><a href="#about"         class="nav-link">About</a></li>
+    <li><a href="#skills"        class="nav-link">Skills</a></li>
+    <li><a href="#projects"      class="nav-link">Projects</a></li>
+    <li><a href="#internship"    class="nav-link">Experience</a></li>
+    <li><a href="#certifications" class="nav-link">Certs</a></li>
+    <li><a href="#contact"       class="nav-link">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <a href="assets/Hariharan resume.pdf" download="Hari_Haran_Resume.pdf" class="btn-resume" aria-label="Download Resume">
+      <span>Resume</span>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section id="home" class="hero" aria-label="Introduction">
+  <canvas id="hero-canvas" aria-hidden="true"></canvas>
+  <div class="hero-content">
+    <div class="hero-badge">B.Tech AI &amp; Data Science | CGPA 8.00</div>
+    <h1 class="hero-title">
+      <span class="hero-greeting">Hi, I'm</span>
+      <span class="hero-name">Hari Haran B</span>
+    </h1>
+    <div class="hero-tagline">
+      <span class="static-text">I build </span>
+      <span class="typed-text" id="typed-roles" aria-live="polite"></span>
+    </div>
+    <p class="hero-description">
+      Enthusiastic Full Stack Developer skilled in Java, React.js, Node.js &amp; MongoDB. Passionate about building scalable, real-time web applications and AI-powered solutions.
+    </p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn-primary" aria-label="View my projects">
+        View Projects
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="#contact" class="btn-secondary">Let's Talk</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-num">8.00</span>
+        <span class="stat-label">CGPA</span>
+      </div>
+      <div class="stat-divider" aria-hidden="true"></div>
+      <div class="stat-item">
+        <span class="stat-num">6</span>
+        <span class="stat-label">Projects</span>
+      </div>
+      <div class="stat-divider" aria-hidden="true"></div>
+      <div class="stat-item">
+        <span class="stat-num">2</span>
+        <span class="stat-label">Internships</span>
+      </div>
+      <div class="stat-divider" aria-hidden="true"></div>
+      <div class="stat-item">
+        <span class="stat-num">5</span>
+        <span class="stat-label">Certifications</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="profile-card" role="img" aria-label="Profile photo of Hari Haran B">
+      <div class="profile-glow" aria-hidden="true"></div>
+      <img src="assets/photo.jpg" alt="Hari Haran B — Full Stack Developer &amp; AI Enthusiast" class="profile-img" loading="eager" />
+      <div class="profile-badge-card">
+        <div>
+          <p class="badge-title">Full Stack Dev</p>
+          <p class="badge-sub">AI &amp; DS Student</p>
+        </div>
+      </div>
+      <div class="floating-tag tag-1" aria-hidden="true"><span>React.js</span></div>
+      <div class="floating-tag tag-2" aria-hidden="true"><span>Node.js</span></div>
+      <div class="floating-tag tag-3" aria-hidden="true"><span>Java</span></div>
+    </div>
+  </div>
+  <div class="scroll-indicator" aria-label="Scroll down">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="section about-section" aria-labelledby="about-heading">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">About Me</span>
+      <h2 id="about-heading" class="section-title">Who I Am</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p class="about-lead">
+          Enthusiastic Full Stack Developer with a solid foundation in Java, SQL, and modern web technologies.
+        </p>
+        <p class="about-body">
+          Skilled in building responsive and real-time web applications using React.js, Node.js, and MongoDB through academic projects and hands-on experience. I combine strong problem-solving skills with a passion for learning emerging technologies.
+        </p>
+        <p class="about-body">
+          Passionate about developing scalable applications that create real impact. I've worked on projects ranging from AI-powered resume analysis to full-stack agriculture platforms — always striving to write clean, efficient code and deliver exceptional user experiences.
+        </p>
+        <p class="about-body">
+          Currently seeking an opportunity to start my career as a Software Developer and contribute effectively to organizational growth.
+        </p>
+
+        <!-- Education inline -->
+        <div class="education-block">
+          <h3 class="edu-heading">Education</h3>
+          <div class="edu-item">
+            <div class="edu-left">
+              <strong>B.Tech – Artificial Intelligence &amp; Data Science</strong>
+              <span>Dr. N.G.P Institute of Technology, Coimbatore</span>
+            </div>
+            <div class="edu-right"><span class="edu-badge">CGPA: 8.00</span></div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-left">
+              <strong>HSC (Class 12)</strong>
+              <span>Swami Vivekananda Matric Hr. Sec. School, Arumbavur</span>
+            </div>
+            <div class="edu-right"><span class="edu-badge">87%</span></div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-left">
+              <strong>SSLC (Class 10)</strong>
+              <span>Swami Vivekananda Matric Hr. Sec. School, Arumbavur</span>
+            </div>
+            <div class="edu-right"><span class="edu-badge">✓</span></div>
+          </div>
+        </div>
+
+        <div class="about-links">
+          <a href="https://github.com/hariharan-balamurugan" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub Profile">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/hari-haran-66ab8629a" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn Profile">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+
+      <div class="about-cards">
+        <div class="info-card">
+          <h3>Degree</h3>
+          <p>B.Tech AI &amp; DS</p>
+          <span>Dr. N.G.P. Institute</span>
+        </div>
+        <div class="info-card">
+          <h3>Location</h3>
+          <p>Coimbatore, TN</p>
+          <span>Open to Remote</span>
+        </div>
+        <div class="info-card">
+          <h3>Interests</h3>
+          <p>UI/UX · ML · DL</p>
+          <span>Prompt Engineering</span>
+        </div>
+        <div class="info-card">
+          <h3>Languages</h3>
+          <p>English · Tamil</p>
+          <span>Bilingual</span>
+        </div>
+        <div class="info-card">
+          <h3>Soft Skills</h3>
+          <p>Team Collaboration</p>
+          <span>Quick Learner</span>
+        </div>
+        <div class="info-card">
+          <h3>Goal</h3>
+          <p>Software Developer</p>
+          <span>Full Stack Role</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="skills" class="section skills-section" aria-labelledby="skills-heading">
+  <canvas id="skills-canvas" aria-hidden="true"></canvas>
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Tech Stack</span>
+      <h2 id="skills-heading" class="section-title">Skills &amp; Technologies</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-category">
+        <h3 class="skill-cat-title">Programming Languages</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Java</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">SQL</span>
+          <span class="skill-tag">Python</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h3 class="skill-cat-title">Frontend</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">React.js</span>
+          <span class="skill-tag">HTML5</span>
+          <span class="skill-tag">CSS3</span>
+          <span class="skill-tag">Responsive Design</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h3 class="skill-cat-title">Backend &amp; Database</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Node.js</span>
+          <span class="skill-tag">MongoDB</span>
+          <span class="skill-tag">MongoDB Atlas</span>
+          <span class="skill-tag">REST APIs</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h3 class="skill-cat-title">Tools &amp; Platforms</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Git &amp; GitHub</span>
+          <span class="skill-tag">VS Code</span>
+          <span class="skill-tag">Postman</span>
+          <span class="skill-tag">n8n</span>
+          <span class="skill-tag">Power BI</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h3 class="skill-cat-title">Core Concepts</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">OOP</span>
+          <span class="skill-tag">Data Structures &amp; Algorithms</span>
+          <span class="skill-tag">DBMS</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <h3 class="skill-cat-title">AI / ML</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Machine Learning</span>
+          <span class="skill-tag">Deep Learning</span>
+          <span class="skill-tag">Sentiment Analysis</span>
+          <span class="skill-tag">AI APIs</span>
+          <span class="skill-tag">NLP</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="proficiency-bars">
+      <h3 class="proficiency-title">Core Proficiencies</h3>
+      <div class="bar-list">
+        <div class="bar-item">
+          <div class="bar-label"><span>React.js / Node.js</span><span class="bar-pct">88%</span></div>
+          <div class="bar-track" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"><div class="bar-fill" data-width="88"></div></div>
+        </div>
+        <div class="bar-item">
+          <div class="bar-label"><span>Java &amp; OOP</span><span class="bar-pct">85%</span></div>
+          <div class="bar-track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"><div class="bar-fill" data-width="85"></div></div>
+        </div>
+        <div class="bar-item">
+          <div class="bar-label"><span>MongoDB / SQL</span><span class="bar-pct">82%</span></div>
+          <div class="bar-track" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100"><div class="bar-fill" data-width="82"></div></div>
+        </div>
+        <div class="bar-item">
+          <div class="bar-label"><span>Python / AI-ML</span><span class="bar-pct">78%</span></div>
+          <div class="bar-track" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100"><div class="bar-fill" data-width="78"></div></div>
+        </div>
+        <div class="bar-item">
+          <div class="bar-label"><span>Data Analytics / Power BI</span><span class="bar-pct">75%</span></div>
+          <div class="bar-track" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"><div class="bar-fill" data-width="75"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects" class="section projects-section" aria-labelledby="projects-heading">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Portfolio</span>
+      <h2 id="projects-heading" class="section-title">Featured Projects</h2>
+      <p class="section-subtitle">Real-world projects built with modern tech stacks — from smart IoT systems to AI-powered platforms.</p>
+    </div>
+
+    <div class="project-filters" role="group" aria-label="Filter projects">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+      <button class="filter-btn" data-filter="ai">AI / ML</button>
+      <button class="filter-btn" data-filter="frontend">Frontend</button>
+    </div>
+
+    <div class="projects-grid" id="projects-grid">
+
+      <!-- Project 1: Smart Parking -->
+      <article class="project-card" data-category="fullstack" aria-label="Smart Parking Booking System">
+        <div class="project-card-inner">
+          <div class="project-card-front">
+            <div class="project-image">
+              <div class="project-img-placeholder" style="background: linear-gradient(135deg, #667eea, #764ba2);" aria-hidden="true">
+                <svg viewBox="0 0 80 80" fill="none"><rect x="10" y="20" width="60" height="45" rx="4" stroke="rgba(255,255,255,0.6)" stroke-width="2"/><text x="28" y="50" fill="rgba(255,255,255,0.8)" font-size="18" font-weight="bold">P</text><circle cx="55" cy="42" r="8" fill="rgba(100,255,150,0.4)" stroke="rgba(100,255,150,0.8)" stroke-width="2"/></svg>
+              </div>
+              <div class="project-category-badge">Full Stack</div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Smart Parking Booking System</h3>
+              <p class="project-desc">Full-stack parking reservation web app with real-time slot availability, booking functionality, and a responsive UI backed by MongoDB.</p>
+              <div class="project-tags">
+                <span>React.js</span><span>Node.js</span><span>MongoDB</span><span>CSS</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-card-back">
+            <h3>Smart Parking System</h3>
+            <p>Developed a full-stack parking reservation application that eliminates guesswork for parking seekers, significantly reducing search time.</p>
+            <ul class="project-features">
+              <li>Real-time slot availability</li>
+              <li>Booking &amp; reservation flow</li>
+              <li>Responsive UI design</li>
+              <li>MongoDB data storage</li>
+              <li>Reduced parking search time</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://sps-zeta.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn primary" aria-label="Live demo">
+                Live Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+              <a href="https://github.com/hariharan-balamurugan" target="_blank" rel="noopener noreferrer" class="project-link-btn secondary">
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2: Resume Match AI -->
+      <article class="project-card featured" data-category="ai fullstack" aria-label="Resume Match AI System">
+        <div class="project-card-inner">
+          <div class="project-card-front">
+            <div class="project-image">
+              <div class="project-img-placeholder" style="background: linear-gradient(135deg, #f093fb, #f5576c);" aria-hidden="true">
+                <svg viewBox="0 0 80 80" fill="none"><rect x="15" y="10" width="35" height="45" rx="3" stroke="rgba(255,255,255,0.6)" stroke-width="2"/><path d="M22 22h20M22 30h20M22 38h12" stroke="rgba(255,255,255,0.5)" stroke-width="1.5" stroke-linecap="round"/><circle cx="56" cy="52" r="14" fill="rgba(255,200,50,0.2)" stroke="rgba(255,200,50,0.8)" stroke-width="2"/><text x="49" y="57" fill="rgba(255,255,255,0.9)" font-size="10" font-weight="bold">AI</text></svg>
+              </div>
+              <div class="project-category-badge featured-badge">AI · Full Stack</div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Resume Match AI System</h3>
+              <p class="project-desc">AI-powered resume analysis platform that compares resumes to job descriptions, identifies missing keywords, generates match percentages, and suggests improvements.</p>
+              <div class="project-tags">
+                <span>React.js</span><span>AI APIs</span><span>Node.js</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-card-back">
+            <h3>Resume Match AI System</h3>
+            <p>Built an intelligent platform that helps job seekers optimize their resumes by leveraging AI to compare and score against job descriptions in real-time.</p>
+            <ul class="project-features">
+              <li>AI-powered resume analysis</li>
+              <li>Match percentage scoring</li>
+              <li>Missing keyword detection</li>
+              <li>Skill gap identification</li>
+              <li>Certification suggestions</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/hariharan-balamurugan" target="_blank" rel="noopener noreferrer" class="project-link-btn primary">
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3: Event Management -->
+      <article class="project-card" data-category="frontend" aria-label="Event Management Application">
+        <div class="project-card-inner">
+          <div class="project-card-front">
+            <div class="project-image">
+              <div class="project-img-placeholder" style="background: linear-gradient(135deg, #43e97b, #38f9d7);" aria-hidden="true">
+                <svg viewBox="0 0 80 80" fill="none"><rect x="12" y="18" width="56" height="50" rx="4" stroke="rgba(255,255,255,0.6)" stroke-width="2"/><path d="M12 30h56" stroke="rgba(255,255,255,0.5)" stroke-width="2"/><rect x="20" y="36" width="12" height="10" rx="2" fill="rgba(255,255,255,0.3)"/><rect x="36" y="36" width="12" height="10" rx="2" fill="rgba(255,255,255,0.3)"/><rect x="52" y="36" width="8" height="10" rx="2" fill="rgba(255,255,255,0.15)"/><path d="M25 20V14M55 20V14" stroke="rgba(255,255,255,0.6)" stroke-width="2" stroke-linecap="round"/></svg>
+              </div>
+              <div class="project-category-badge">Frontend</div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Event Management Application</h3>
+              <p class="project-desc">Web application for seamless event management with registration functionality, dynamic event listing, and improved accessibility — eliminating manual event handling.</p>
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-card-back">
+            <h3>Event Management App</h3>
+            <p>A dynamic web application that streamlines event organization and registration, making it easy for organizers to manage events and for users to register seamlessly.</p>
+            <ul class="project-features">
+              <li>Registration functionality</li>
+              <li>Dynamic event listing</li>
+              <li>Improved accessibility</li>
+              <li>Reduced manual handling</li>
+              <li>Responsive layout</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://agent-6a3ea930562f5--event-managementapplication.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn primary" aria-label="Live demo">
+                Live Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+              <a href="https://github.com/hariharan-balamurugan/Event-Management--application" target="_blank" rel="noopener noreferrer" class="project-link-btn secondary">
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 4: Agro Smart -->
+      <article class="project-card" data-category="fullstack ai" aria-label="Agro Smart ICFS Platform">
+        <div class="project-card-inner">
+          <div class="project-card-front">
+            <div class="project-image">
+              <div class="project-img-placeholder" style="background: linear-gradient(135deg, #4facfe, #00f2fe);" aria-hidden="true">
+                <svg viewBox="0 0 80 80" fill="none"><path d="M40 12 C28 26 16 32 16 50 C16 62 28 68 40 68 C52 68 64 62 64 50 C64 32 52 26 40 12Z" stroke="rgba(255,255,255,0.7)" stroke-width="2" fill="rgba(255,255,255,0.08)"/><path d="M40 68 L40 38" stroke="rgba(255,255,255,0.6)" stroke-width="2"/><path d="M40 52 Q52 44 62 40" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/><circle cx="20" cy="28" r="5" fill="rgba(255,220,50,0.3)" stroke="rgba(255,220,50,0.8)" stroke-width="1.5"/></svg>
+              </div>
+              <div class="project-category-badge">Full Stack · AI/ML</div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Agro Smart (ICFS)</h3>
+              <p class="project-desc">Integrated Cooperative Farming System connecting farmers, buyers, workers, and equipment renters. Features AI fertilizer recommendations and real-time weather data — presented at MSME Hackathon.</p>
+              <div class="project-tags">
+                <span>React.js</span><span>Node.js</span><span>MongoDB</span><span>Python</span><span>OpenWeatherMap API</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-card-back">
+            <h3>Agro Smart (ICFS)</h3>
+            <p>A comprehensive agricultural ecosystem platform that connects all farming stakeholders. Featured role-based dashboards and AI-powered recommendations for fertilizers using live weather data.</p>
+            <ul class="project-features">
+              <li>4 role-based dashboards</li>
+              <li>Farmer/Buyer/Worker/Renter</li>
+              <li>AI fertilizer recommendation</li>
+              <li>OpenWeatherMap integration</li>
+              <li>MSME Hackathon project</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://project-nine-kappa-80.vercel.app" target="_blank" rel="noopener noreferrer" class="project-link-btn primary" aria-label="Live demo">
+                Live Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+              <a href="https://github.com/hariharan-balamurugan/agro-unity-link" target="_blank" rel="noopener noreferrer" class="project-link-btn secondary">
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 5: Music Generator AI -->
+      <article class="project-card featured" data-category="ai" aria-label="Music Generator AI using RNN LSTM">
+        <div class="project-card-inner">
+          <div class="project-card-front">
+            <div class="project-image">
+              <div class="project-img-placeholder" style="background: linear-gradient(135deg, #a18cd1, #fbc2eb);" aria-hidden="true">
+                <svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="26" stroke="rgba(255,255,255,0.5)" stroke-width="2"/><path d="M32 30 Q40 20 48 30 Q56 40 48 50 Q40 60 32 50 Q24 40 32 30Z" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.6)" stroke-width="1.5"/><path d="M34 36 L34 48 L44 42Z" fill="rgba(255,255,255,0.8)"/><circle cx="58" cy="24" r="6" fill="rgba(255,200,100,0.3)" stroke="rgba(255,200,100,0.9)" stroke-width="1.5"/><text x="54" y="28" fill="rgba(255,255,255,0.9)" font-size="7" font-weight="bold">AI</text></svg>
+              </div>
+              <div class="project-category-badge featured-badge">AI · Deep Learning</div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Music Generator AI (RNN-LSTM)</h3>
+              <p class="project-desc">Deep learning model that generates original music using RNN with LSTM architecture. Learns patterns from MIDI files and composes new melodies based on user mood and instrument preferences.</p>
+              <div class="project-tags">
+                <span>Python</span><span>TensorFlow</span><span>LSTM</span><span>Music21</span><span>Google Colab</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-card-back">
+            <h3>Music Generator AI</h3>
+            <p>An RNN-LSTM model trained on MIDI datasets that generates unique AI-composed music based on user-selected emotion (happy, sad, relax) and instrument (piano, guitar, violin).</p>
+            <ul class="project-features">
+              <li>RNN (LSTM) music generation</li>
+              <li>Emotion &amp; instrument input</li>
+              <li>MIDI dataset via Music21</li>
+              <li>Exports AI-composed MIDI files</li>
+              <li>Deployed on HuggingFace Spaces</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://huggingface.co/spaces/haribal28/Music_generator" target="_blank" rel="noopener noreferrer" class="project-link-btn primary" aria-label="Live demo on HuggingFace">
+                Live Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+              <a href="https://github.com/hariharan-balamurugan/AI-based-music-generation" target="_blank" rel="noopener noreferrer" class="project-link-btn secondary">
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 6: PlacementPrep AI (RAG) -->
+      <article class="project-card featured" data-category="ai" aria-label="PlacementPrep AI RAG Platform">
+        <div class="project-card-inner">
+          <div class="project-card-front">
+            <div class="project-image">
+              <div class="project-img-placeholder" style="background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);" aria-hidden="true">
+                <svg viewBox="0 0 80 80" fill="none">
+                  <circle cx="40" cy="38" r="20" stroke="rgba(100,220,255,0.5)" stroke-width="1.5" fill="rgba(100,220,255,0.07)"/>
+                  <path d="M30 32 Q40 22 50 32 Q58 40 50 48 Q40 58 30 48 Q22 40 30 32Z" fill="rgba(100,220,255,0.1)" stroke="rgba(100,220,255,0.6)" stroke-width="1.2"/>
+                  <line x1="40" y1="18" x2="40" y2="58" stroke="rgba(100,220,255,0.3)" stroke-width="1"/>
+                  <line x1="20" y1="38" x2="60" y2="38" stroke="rgba(100,220,255,0.3)" stroke-width="1"/>
+                  <circle cx="40" cy="38" r="5" fill="rgba(100,220,255,0.8)"/>
+                  <circle cx="40" cy="18" r="3" fill="rgba(255,180,50,0.9)"/>
+                  <circle cx="60" cy="38" r="3" fill="rgba(255,180,50,0.9)"/>
+                  <circle cx="40" cy="58" r="3" fill="rgba(255,180,50,0.9)"/>
+                  <circle cx="20" cy="38" r="3" fill="rgba(255,180,50,0.9)"/>
+                  <text x="52" y="18" fill="rgba(100,220,255,0.9)" font-size="7" font-weight="bold">RAG</text>
+                </svg>
+              </div>
+              <div class="project-category-badge featured-badge">AI &middot; RAG &middot; NLP</div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">PlacementPrep AI (RAG)</h3>
+              <p class="project-desc">AI-powered placement preparation assistant using Retrieval-Augmented Generation. Indexes academic PDFs with FAISS vector search, generates contextual answers, aptitude quizzes, resume analysis, and company-specific prep guides.</p>
+              <div class="project-tags">
+                <span>Python</span><span>Streamlit</span><span>LangChain</span><span>FAISS</span><span>Groq API</span><span>HuggingFace</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-card-back">
+            <h3>PlacementPrep AI (RAG)</h3>
+            <p>Built a full RAG pipeline &mdash; PDF ingestion &rarr; semantic chunking &rarr; FAISS vector indexing &rarr; similarity retrieval &rarr; LLM answer generation &mdash; to deliver hyper-relevant placement prep assistance.</p>
+            <ul class="project-features">
+              <li>RAG chatbot with source citations</li>
+              <li>Resume skill analyzer &amp; gap report</li>
+              <li>Company-specific interview prep</li>
+              <li>AI-generated aptitude quizzes</li>
+              <li>Local FAISS + SentenceTransformers</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/hariharan-balamurugan" target="_blank" rel="noopener noreferrer" class="project-link-btn primary" aria-label="View on GitHub">
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== INTERNSHIP / EXPERIENCE ===== -->
+<section id="internship" class="section internship-section" aria-labelledby="internship-heading">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Experience</span>
+      <h2 id="internship-heading" class="section-title">Internships &amp; Journey</h2>
+    </div>
+    <div class="exp-grid">
+
+      <!-- Internship 1 -->
+      <div class="exp-card">
+        <div class="exp-icon">01</div>
+        <div class="exp-body">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-title">Full Stack Development Intern</h3>
+              <span class="exp-company">Analasoft Technology</span>
+            </div>
+            <span class="exp-duration">15 Days</span>
+          </div>
+          <ul class="exp-list">
+            <li>Frontend and backend development</li>
+            <li>Worked on real-time web applications</li>
+            <li>Coding, debugging &amp; problem-solving</li>
+            <li>Deployment practices</li>
+          </ul>
+          <div class="exp-tags">
+            <span>React.js</span><span>Node.js</span><span>Full Stack</span><span>Deployment</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Internship 2 -->
+      <div class="exp-card">
+        <div class="exp-icon">02</div>
+        <div class="exp-body">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-title">Data Analytics Virtual Internship</h3>
+              <span class="exp-company">Deloitte (Forage Platform)</span>
+            </div>
+            <span class="exp-duration">Virtual</span>
+          </div>
+          <ul class="exp-list">
+            <li>Data cleaning &amp; preparation</li>
+            <li>Data transformation pipelines</li>
+            <li>Power BI dashboard creation</li>
+            <li>Business insights generation</li>
+          </ul>
+          <div class="exp-tags">
+            <span>Power BI</span><span>Data Analytics</span><span>Deloitte</span><span>Forage</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Co-Curricular -->
+    <div class="cocurricular-block">
+      <h3 class="cocurr-heading">Co-Curricular Activities</h3>
+      <div class="cocurr-grid">
+        <div class="cocurr-item">
+          <p>Attended <strong>NLP Workshop</strong> at Karpagam College</p>
+        </div>
+        <div class="cocurr-item">
+          <p>Presented paper on <strong>Sustainable Development</strong> at KPR College</p>
+        </div>
+        <div class="cocurr-item">
+          <p>Participated in <strong>MSME Hackathon</strong> with Agro Smart project</p>
+        </div>
+        <div class="cocurr-item">
+          <p>Participated in <strong>Hackathon</strong> at Sri Ramakrishna Institute of Technology</p>
+        </div>
+        <div class="cocurr-item">
+          <p>Developed <strong>Sentiment Analysis</strong> system using Machine Learning</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CERTIFICATIONS ===== -->
+<section id="certifications" class="section cert-section" aria-labelledby="cert-heading">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Credentials</span>
+      <h2 id="cert-heading" class="section-title">Certifications</h2>
+    </div>
+    <div class="cert-grid">
+      <div class="cert-card">
+        <div class="cert-logo infosys" aria-hidden="true">IS</div>
+        <div class="cert-body">
+          <h3>Java Programming Certification</h3>
+          <span class="cert-issuer">Infosys Springboard</span>
+        </div>
+        <span class="cert-badge">✓</span>
+      </div>
+      <div class="cert-card">
+        <div class="cert-logo infosys" aria-hidden="true">IS</div>
+        <div class="cert-body">
+          <h3>Python Programming Certification</h3>
+          <span class="cert-issuer">Infosys Springboard</span>
+        </div>
+        <span class="cert-badge">✓</span>
+      </div>
+      <div class="cert-card">
+        <div class="cert-logo nptel" aria-hidden="true">NP</div>
+        <div class="cert-body">
+          <h3>Blockchain Technology</h3>
+          <span class="cert-issuer">NPTEL</span>
+        </div>
+        <span class="cert-badge">✓</span>
+      </div>
+      <div class="cert-card">
+        <div class="cert-logo nptel" aria-hidden="true">NP</div>
+        <div class="cert-body">
+          <h3>Human-Computer Interaction (HCI)</h3>
+          <span class="cert-issuer">NPTEL</span>
+        </div>
+        <span class="cert-badge">✓</span>
+      </div>
+      <div class="cert-card">
+        <div class="cert-logo simplilearn" aria-hidden="true">SL</div>
+        <div class="cert-body">
+          <h3>Power BI for Data Analytics</h3>
+          <span class="cert-issuer">Simplilearn</span>
+        </div>
+        <span class="cert-badge">✓</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+  <canvas id="contact-canvas" aria-hidden="true"></canvas>
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Get In Touch</span>
+      <h2 id="contact-heading" class="section-title">Let's Work Together</h2>
+      <p class="section-subtitle">I'm actively seeking Software Developer opportunities. Whether you have a project, internship, or job role — let's connect!</p>
+    </div>
+    <div class="contact-grid contact-grid--single">
+      <div class="contact-info">
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div>
+            <h3>Email</h3>
+            <a href="mailto:hariharan.b.dev@gmail.com">hariharan.b.dev@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1.21h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.18 6.18l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div>
+            <h3>Phone</h3>
+            <a href="tel:+918344432551">+91 83444 32551</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </div>
+          <div>
+            <h3>LinkedIn</h3>
+            <a href="https://www.linkedin.com/in/hari-haran-66ab8629a" target="_blank" rel="noopener noreferrer">linkedin.com/in/hari-haran</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+          </div>
+          <div>
+            <h3>GitHub</h3>
+            <a href="https://github.com/hariharan-balamurugan" target="_blank" rel="noopener noreferrer">github.com/hariharan-balamurugan</a>
+          </div>
+        </div>
+        <div class="resume-download-card">
+          <div>
+            <h3>Resume</h3>
+            <p>Download my latest CV with full details.</p>
+          </div>
+          <a href="assets/Hariharan resume.pdf" download="Hari_Haran_Resume.pdf" class="btn-download">
+            Download PDF
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-inner">
+      <p class="footer-copy">&copy; 2026 <strong>Hari Haran B</strong> — Built with Three.js</p>
+      <div class="footer-links">
+        <a href="https://github.com/hariharan-balamurugan" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/hari-haran-66ab8629a" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:hariharan.b.dev@gmail.com">Email</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="back-to-top" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+</button>
+
+<script src="main.js"></script>
+</body>
+</html>
