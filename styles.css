@@ -1831,6 +1831,41 @@ button { font-family: inherit; cursor: pointer; }
   .cocurr-grid { grid-template-columns: 1fr; }
   .about-cards { grid-template-columns: 1fr 1fr; }
   .exp-card { flex-direction: column; gap: 12px; }
+
+  /* ── Hero mobile fix ── */
+  .hero {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
+    padding: 100px 20px 60px;
+    gap: 40px;
+    text-align: center;
+  }
+
+  /* Show photo ABOVE the text on mobile */
+  .hero-content { order: 2; }
+  .hero-visual  { order: 1; }
+
+  .hero-description { max-width: 100%; }
+  .hero-cta { justify-content: center; }
+  .hero-stats { justify-content: center; flex-wrap: wrap; gap: 16px; }
+  .hero-badge { justify-content: center; }
+
+  /* Shrink profile card to fit mobile */
+  .profile-card {
+    width: 220px;
+    height: 250px;
+  }
+
+  /* Hide floating tags so they don't overflow */
+  .floating-tag { display: none; }
+
+  /* Badge card stays visible but repositioned */
+  .profile-badge-card {
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -30px;
+    white-space: nowrap;
+  }
 }
 
 @media (max-width: 480px) {
