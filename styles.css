@@ -572,6 +572,7 @@ button { font-family: inherit; cursor: pointer; }
 
 /* ===== ABOUT SECTION ===== */
 .about-section { background: linear-gradient(180deg, var(--bg-primary), var(--bg-secondary)); }
+.about-mobile-photo { display: none; }
 
 .about-grid {
   display: grid;
@@ -1841,30 +1842,34 @@ button { font-family: inherit; cursor: pointer; }
     text-align: center;
   }
 
-  /* Show photo ABOVE the text on mobile */
-  .hero-content { order: 2; }
-  .hero-visual  { order: 1; }
+  /* Hide hero photo on mobile, show it above Who I Am instead */
+  .hero-visual { display: none; }
 
   .hero-description { max-width: 100%; }
   .hero-cta { justify-content: center; }
   .hero-stats { justify-content: center; flex-wrap: wrap; gap: 16px; }
   .hero-badge { justify-content: center; }
 
-  /* Shrink profile card to fit mobile */
-  .profile-card {
-    width: 220px;
-    height: 250px;
+  /* Show mobile profile photo above Who I Am */
+  .about-mobile-photo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 24px;
   }
-
-  /* Hide floating tags so they don't overflow */
-  .floating-tag { display: none; }
-
-  /* Badge card stays visible but repositioned */
-  .profile-badge-card {
-    left: 50%;
-    transform: translateX(-50%);
-    bottom: -30px;
-    white-space: nowrap;
+  .about-mobile-photo-ring {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    padding: 4px;
+    background: var(--gradient-main);
+    box-shadow: var(--shadow-glow);
+  }
+  .about-mobile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--bg-primary);
   }
 }
 
